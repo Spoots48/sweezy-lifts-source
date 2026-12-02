@@ -11,8 +11,8 @@
       "name": "Sweezy Lifts",
       "bundleIdentifier": "com.sweezybeatz.lifts",
       "developerName": "Sweezy Beatz",
-      "subtitle": "Your cut, your lifts, and Vee.",
-      "localizedDescription": "Track the 11-week cut from 169 to 160: the Push · Pull · Legs · Upper · Lower split with a workout player and rest timer, the meal plan and recipes, daily weigh-ins against the roadmap, photo check-ins with an on-device taper reading, the Journey, optional Apple Watch data, and Vee the dragon cheering you on. Backs up to a folder you choose so a reinstall never loses your progress.",
+      "subtitle": "Your cut, your lifts, your skin, and Vee.",
+      "localizedDescription": "Track the 11-week cut from 170 to 160: the Push · Pull · Legs · Upper · Lower split with the arm builder, a workout player and rest timer, the meal plan and recipes, daily weigh-ins against the roadmap, your morning and night skincare routine in order with a consistency tracker, posture work, photo check-ins with an on-device taper reading, the Journey, Apple Health sync, and Vee the dragon cheering you on. Backs up to a folder you choose so a reinstall never loses your progress. The Apple Watch app installs from a Mac only.",
       "iconURL": "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/icon.png",
       "tintColor": "FF8D4C",
       "category": "lifestyle",
@@ -25,6 +25,15 @@
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/8-workout.png"
       ],
       "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "8",
+          "date": "2026-12-02",
+          "localizedDescription": "Adds skincare routines, arm and posture work, and the homemade pizza recipe. Updates meal logging, workout layouts, and progress charts.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.1-8/SweezyLifts.ipa",
+          "size": 5255168,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "2",
@@ -51,8 +60,8 @@
         ],
         "privacy": {
           "NSCameraUsageDescription": "Sweezy Lifts uses the camera for your check-in photos. They stay on your phone.",
-          "NSHealthShareUsageDescription": "Read steps, sleep, heart rate, HRV, walks and weigh-ins from Apple Health to show them next to your plan.",
-          "NSHealthUpdateUsageDescription": "Save your weigh-ins to Apple Health.",
+          "NSHealthShareUsageDescription": "Read steps, sleep, heart rate, HRV, walks, weigh-ins and body fat from Apple Health to show them next to your plan.",
+          "NSHealthUpdateUsageDescription": "Save your weigh-ins, body fat, waist, workouts and daily nutrition to Apple Health.",
           "NSPhotoLibraryAddUsageDescription": "Save your check-in photos to your camera roll so they're never lost.",
           "NSPhotoLibraryUsageDescription": "Pick check-in photos from your library. They stay on your phone."
         }
