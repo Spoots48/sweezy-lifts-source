@@ -27,6 +27,15 @@
       ],
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "10",
+          "date": "2026-12-02",
+          "localizedDescription": "Skin tab: a picture of each product on its step, a Your products shelf with how and when to use each one, a today summary, and animated how-tos for chin tucks, wall angels, the doorway chest stretch and thoracic extensions.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.3-10/SweezyLifts.ipa",
+          "size": 5348133,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "9",
           "date": "2026-12-02",
