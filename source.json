@@ -19,12 +19,22 @@
       "screenshots": [
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/1-today.png",
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/2-journey.png",
-        "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/3-photos.png",
+        "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/3-skin.png",
+        "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/4-progress.png",
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/5-plan.png",
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/6-push-day.png",
         "https://raw.githubusercontent.com/Spoots48/sweezy-lifts-source/main/screenshots/8-workout.png"
       ],
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "9",
+          "date": "2026-12-02",
+          "localizedDescription": "Skin tab with your morning and night routine in order and a consistency tracker, the arm builder, posture work, free time in the routine, and the 1-or-2 pizza switch.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.2-9/SweezyLifts.ipa",
+          "size": 5255176,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "8",
