@@ -27,6 +27,15 @@
       ],
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "11",
+          "date": "2026-12-14",
+          "localizedDescription": "The cut restarts with Monday, Dec 14 as day one. Your old data is copied aside first, then the progress starts fresh.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.4-11/SweezyLifts.ipa",
+          "size": 5348511,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.3",
           "buildVersion": "10",
           "date": "2026-12-02",
