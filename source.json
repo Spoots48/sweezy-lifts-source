@@ -27,6 +27,15 @@
       ],
       "versions": [
         {
+          "version": "1.7",
+          "buildVersion": "15",
+          "date": "2026-12-21",
+          "localizedDescription": "Vee moves twice as smoothly in every mood, and has a new body for when you get close to your goal.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.7-15/SweezyLifts.ipa",
+          "size": 32371481,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.6",
           "buildVersion": "14",
           "date": "2026-12-21",
