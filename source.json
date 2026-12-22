@@ -27,6 +27,15 @@
       ],
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "14",
+          "date": "2026-12-21",
+          "localizedDescription": "Every exercise is now animated in 3D, including the posture moves. The Journey map runs cleanly to the top of the screen, the Not logged yet buttons stay inside their card, and pages with lots of lifts load more reliably.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.6-14/SweezyLifts.ipa",
+          "size": 29239255,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.5",
           "buildVersion": "13",
           "date": "2026-12-21",
