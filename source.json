@@ -27,6 +27,15 @@
       ],
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "13",
+          "date": "2026-12-21",
+          "localizedDescription": "A whole new look. Vee is in 3D with ten moods, in a gym on lifting days and a park on rest days that follow the time of day. Redesigned Today, workout player, quick log, Progress, Plan and Journey. Prefer the old look? Settings, Design, Classic. The cut starts from Dec 14, and everything you logged since then stays. New 3D exercise animations are coming in the next update.",
+          "downloadURL": "https://github.com/Spoots48/sweezy-lifts-source/releases/download/v1.5-13/SweezyLifts.ipa",
+          "size": 17339015,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "11",
           "date": "2026-12-14",
